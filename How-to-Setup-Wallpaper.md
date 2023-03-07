@@ -37,3 +37,5 @@ Width  Height  LEDs
 # Special Thanks
 - [OpenRGB by CalcProgrammer1](https://gitlab.com/CalcProgrammer1/OpenRGB)
 - [OpenRGB.NET SDK by diogotr7](https://github.com/diogotr7/OpenRGB.NET)
+- [WindowsDisplayAPI by Soroush Falahati](https://github.com/falahati/WindowsDisplayAPI)
+- [Json.NET by newtonsoft](https://github.com/JamesNK/Newtonsoft.Json)
