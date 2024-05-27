@@ -42,8 +42,6 @@ If you haven't install OpenRGB, click [here](https://openrgb.org/#downloads) to 
 </tr>
 </table>
 
-![image](https://user-images.githubusercontent.com/11488961/201520080-4f8fc71e-c041-4509-87f4-c31f5819d11f.png)
-
 3. Save Settings, Click Rescan Devices or Restart OpenRGB.
 4. On OpenRGB, go to SDK Server, click Start Server.
 5. OpenRGB Wallpaper should now automatically connects to OpenRGB.
