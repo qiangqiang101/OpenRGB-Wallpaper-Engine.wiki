@@ -2,20 +2,46 @@ If you haven't install OpenRGB, click [here](https://openrgb.org/#downloads) to 
 
 1. Run OpenRGB, go to Settings tab, Click E1.31 Devices.
 2. Click Add button at bottom, Enter:
-```
-Name: Wallpaper1 (Must identical with Device Name on Wallpaper Engine)
-IP: Put a bogus IP (Example: 0.0.0.1)
-Start Universe: 1
-Start Channel: 1
-Number of LEDs: 2304
-Type: Matrix
-Matrix Width: 64
-Matrix Height: 36
-Matrix Order: Horizontal Top Left
-RGB Order: GRB
-Universe Size: 510
-Keepalive Time: 1000
-```
+
+<table>
+<tr>
+<td><b>Name</b></td>
+<td>Wallpaper1</td>
+<td><b>IP (Unicast)</b></td>
+<td>127.0.0.254</td>
+</tr>
+<tr>
+<td><b>Start Universe</b></td>
+<td>1</td>
+<td><b>Start Channel</b></td>
+<td>1</td>
+</tr>
+<tr>
+<td><b>Number of LEDs</b></td>
+<td>2304</td>
+<td><b>Type</b></td>
+<td>Matrix</td>
+</tr>
+<tr>
+<td><b>Matrix Width</b></td>
+<td>64</td>
+<td><b>Matrix Height</b></td>
+<td>36</td>
+</tr>
+<tr>
+<td><b>Matrix Order</b></td>
+<td>Horizon Top Left</td>
+<td><b>RGB Order</b></td>
+<td>RGB</td>
+</tr>
+<tr>
+<td><b>Universe Size</b></td>
+<td>510</td>
+<td><b>Keepalive Time</b></td>
+<td>1000</td>
+</tr>
+</table>
+
 ![image](https://user-images.githubusercontent.com/11488961/201520080-4f8fc71e-c041-4509-87f4-c31f5819d11f.png)
 
 3. Save Settings, Click Rescan Devices or Restart OpenRGB.
